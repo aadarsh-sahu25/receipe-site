@@ -1,0 +1,95 @@
+body
+{
+    background-color: rgb(234, 188, 232);
+    color: rgb(231, 95, 4)
+}
+h1
+{
+    text-align:center ;
+    color: red;
+}
+#description
+{
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    text-align: right;
+}
+h2
+{
+    color: rgba(158, 7, 171, 0.954);
+}
+nav
+{
+    background-color: black;
+}
+nav a
+{
+    color: white;
+    padding: 2px 30px;
+    text-decoration: none;
+}
+nav a:hover
+{
+    background-color: rgb(85, 187, 242);
+    color: black;
+}
+nav a:active
+{
+    background-color: yellow;
+    color: black;
+}
+ul
+{
+    list-style-type: circle ;
+    color: red;
+     
+
+}
+ul :nth-child(odd)
+{
+    color: blue;
+}
+ol
+{
+    list-style-type:armenian ;
+    
+}
+ol
+{
+    display: flexbox;
+    flex-direction: column;
+    width: 60%;
+    background-color: rgb(43, 113, 226);
+    color: black;
+    padding: 10px;
+    text-align: center;
+    border-radius: 40px;
+
+}
+@media(max-width:600px)
+{
+    nav
+    {
+        display: flex;
+        flex-direction: column;
+    };
+    ol
+    {
+        flex-direction: column ;
+    }
+    
+}
+img
+{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 30%;
+}
+footer
+{
+    background-color: black;
+    color:red;
+    text-align: center;
+    padding: 1px;
+}
